@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+
+Sitemap: https://ethercraftguild.github.io/sitemap-index.xml
